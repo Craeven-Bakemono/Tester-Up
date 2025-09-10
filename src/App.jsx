@@ -2,7 +2,7 @@ import Hero from "./components/Hero";
 import HowItWorks from "./components/HowItWorks";
 import Benefits from "./components/Benefits";
 import TrustSection from "./components/TrustSection";
-import Footer from "./components/footer";
+import Footer from  "src/components/Footer.jsx";
 import FAQ from "./components/FAQ";
 import CTA from "./components/CTA";
 
